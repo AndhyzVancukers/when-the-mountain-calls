@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0b1220; color: #dfe7f2; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  #wrap { display: flex; gap: 14px; padding: 12px; align-items: flex-start; }
+  #map { font-size: 19px; line-height: 1.12; letter-spacing: 2px; background: #0e1830;
+         border: 2px solid #2b4470; border-radius: 8px; padding: 10px 12px; margin: 0; white-space: pre; }
+  #panel { flex: 1; min-width: 330px; font-size: 14.5px; line-height: 1.45; }
+  h1 { font-size: 23px; margin: 0; letter-spacing: 1px; color: #ffe45c; }
+  h2 { font-size: 13px; margin: 12px 0 4px; color: #9be7ff; letter-spacing: 1px; }
+  .sub { color: #8fa3bf; margin-bottom: 8px; }
+  .stat b { color: #ffffff; }
+  .quest { background: #16294d; border-left: 4px solid #ffe45c; padding: 7px 9px; margin: 8px 0; }
+  .clue { background: #14261c; border-left: 4px solid #7CFC9A; padding: 7px 9px; }
+  .have { color: #b7f4c7; } .lack { color: #66788f; }
+  .warn { color: #ff9d5c; }
+  .log { color: #c9d4e3; } .log div { margin-bottom: 3px; }
+  .over { background: #3d0f1e; border: 2px solid #ff3860; padding: 10px; margin-top: 10px; font-size: 16px; }
+  .keys, .legend, .credit { color: #8fa3bf; margin-top: 10px; font-size: 13px; }
+  .credit { border-top: 1px solid #2b4470; padding-top: 6px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <pre id="map" aria-label="ASCII map of the mountain pass; you are the @"></pre>
+  <div id="panel"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
